@@ -28,15 +28,11 @@ npm run preview
 
 ## Enable the contact form
 
-The form submits directly to Formspree. Create a form in your Formspree account, set its notification recipient to `santhoshrvs26@gmail.com`, and verify that email address. Copy the form endpoint, then create `.env.local` in the project root for local development:
+The form submits directly to Formspree at `https://formspree.io/f/xoewvrvg`. Set the notification recipient for this form to `santhoshrvs26@gmail.com` in Formspree and verify that address.
 
-```env
-VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
-```
+For local development, copy `.env.example` to `.env.local`. The GitHub Pages workflow also passes the same public endpoint into the production build. If you replace the Formspree form, update the endpoint in `.env.example` and `.github/workflows/deploy.yml`.
 
-Restart the Vite dev server after changing the environment file. Do not commit `.env.local`; the endpoint example is in `.env.example`.
-
-For the deployed site, add a repository Actions variable named `VITE_FORMSPREE_ENDPOINT` under **Settings → Secrets and variables → Actions → Variables**. Set its value to the same Formspree endpoint. The deploy workflow passes that variable into the production build. Re-run the workflow or push a commit after adding it.
+Restart the Vite dev server after changing `.env.local`. Do not commit `.env.local`; it is ignored by Git.
 
 ## Deployment
 
