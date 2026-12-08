@@ -309,7 +309,7 @@ function Hero() {
           <div className="hero-socials">
             <SocialLink href="https://github.com/SanthoshMCA26" label="GitHub" icon="github" />
             <SocialLink href="https://linkedin.com/in/santhosh-m-967093293" label="LinkedIn" icon="linkedin" />
-            <a className="social-link" href="mailto:santhoshpsg23@gmail.com" aria-label="Email Santhosh">
+            <a className="social-link" href="mailto:santhoshrvs26@gmail.com" aria-label="Email Santhosh">
               <Icon name="mail" />
             </a>
           </div>
@@ -513,7 +513,7 @@ function Contact() {
     if (!endpoint || endpoint.includes('your-form-id')) {
       setStatus({
         type: 'error',
-        message: 'Add your Formspree endpoint to .env.local before sending a message.',
+        message: 'The contact form is not connected yet. Email me directly at',
       });
       return;
     }
@@ -560,9 +560,9 @@ function Contact() {
         />
         <div className="contact-grid">
           <div className="contact-details reveal">
-            <a className="contact-item" href="mailto:santhoshpsg23@gmail.com">
+            <a className="contact-item" href="mailto:santhoshrvs26@gmail.com">
               <span className="contact-icon"><Icon name="mail" /></span>
-              <span><small>Email me</small><strong>santhoshpsg23@gmail.com</strong></span>
+              <span><small>Email me</small><strong>santhoshrvs26@gmail.com</strong></span>
               <Icon name="arrow" size={17} />
             </a>
             <a className="contact-item" href="tel:+919344678380">
@@ -600,7 +600,12 @@ function Contact() {
               <span>Message</span>
               <textarea name="message" rows="4" placeholder="Tell me a little about what you have in mind..." required />
             </label>
-            <p className={`form-status ${status.type}`} role="status" aria-live="polite">{status.message}</p>
+            <p className={`form-status ${status.type}`} role="status" aria-live="polite">
+              {status.message}
+              {status.type === 'error' && !endpoint && (
+                <> <a href="mailto:santhoshrvs26@gmail.com">santhoshrvs26@gmail.com</a>.</>
+              )}
+            </p>
             <button className="button button-primary form-submit" type="submit" disabled={sending}>
               {sending ? 'Sending…' : 'Send message'} <Icon name="send" size={17} />
             </button>

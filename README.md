@@ -28,13 +28,15 @@ npm run preview
 
 ## Enable the contact form
 
-The form submits directly to Formspree. Create a form in your Formspree account, copy its endpoint, then create `.env.local` in the project root:
+The form submits directly to Formspree. Create a form in your Formspree account, set its notification recipient to `santhoshrvs26@gmail.com`, and verify that email address. Copy the form endpoint, then create `.env.local` in the project root for local development:
 
 ```env
 VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
 ```
 
 Restart the Vite dev server after changing the environment file. Do not commit `.env.local`; the endpoint example is in `.env.example`.
+
+For the deployed site, add a repository Actions variable named `VITE_FORMSPREE_ENDPOINT` under **Settings → Secrets and variables → Actions → Variables**. Set its value to the same Formspree endpoint. The deploy workflow passes that variable into the production build. Re-run the workflow or push a commit after adding it.
 
 ## Deployment
 

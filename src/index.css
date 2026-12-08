@@ -221,6 +221,7 @@ a.contact-item:hover { transform: translateX(3px); border-color: rgba(47,222,196
 .form-status { min-height: 1.35rem; margin-bottom: .6rem; font-size: .82rem; }
 .form-status.success { color: var(--teal); }
 .form-status.error { color: #ff9a8b; }
+.form-status a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .form-submit { width: 100%; }
 .form-submit:disabled { opacity: .7; cursor: wait; }
 
