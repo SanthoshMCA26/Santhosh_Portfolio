@@ -97,7 +97,7 @@ const projects = [
     alt: 'Digital library management project preview',
     tags: ['HTML', 'CSS', 'JavaScript'],
     accent: 'violet',
-    demo: 'https://santhoshmca26.github.io/Digital_llibary_management/',
+    demo: 'https://dlms.genzdev.online/',
     source: 'https://github.com/SanthoshMCA26/Digital_llibary_management',
   },
   {
