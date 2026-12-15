@@ -298,7 +298,7 @@ function Hero() {
             </a>
             <a
               className="button button-outline"
-              href="https://drive.google.com/file/d/1GZAOPc47_vmZ4SPbWQ9FwGS1z_adj7tq/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1pqWq1gpWMLj_MFgfPvPe84sEVQVzodMM/view?usp=drive_link"
               target="_blank"
               rel="noreferrer"
             >
